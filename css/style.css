@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #333;
+    font-family: 'Microsoft YaHei', sans-serif;
+}
+
+#game-container {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+}
+
+#ui-layer {
+    position: absolute;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#call-btns, #play-btns {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    background: linear-gradient(180deg, #ffd700, #ff9500);
+    border: none;
+    border-radius: 20px;
+    color: #333;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: all 0.2s;
+    min-width: 80px;
+}
+
+button:hover {
+    background: linear-gradient(180deg, #ffed4a, #ffb800);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+#deal-btn, #restart-btn {
+    background: linear-gradient(180deg, #4CAF50, #2E7D32);
+    color: white;
+    padding: 15px 40px;
+    font-size: 20px;
+}
+
+#deal-btn:hover, #restart-btn:hover {
+    background: linear-gradient(180deg, #66BB6A, #43A047);
+}
+
+#pass-btn {
+    background: linear-gradient(180deg, #9e9e9e, #616161);
+    color: white;
+}
+
+#pass-btn:hover {
+    background: linear-gradient(180deg, #bdbdbd, #757575);
+}
+
+#hint-btn {
+    background: linear-gradient(180deg, #2196F3, #1565C0);
+    color: white;
+}
+
+#hint-btn:hover {
+    background: linear-gradient(180deg, #42A5F5, #1976D2);
+}
+
+/* 玩家标签 */
+.player-label {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 14px;
+    z-index: 5;
+    min-width: 80px;
+    border: 2px solid transparent;
+    transition: all 0.3s;
+}
+
+.player-label.active {
+    border-color: #ffd700;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+    background: rgba(50, 50, 0, 0.8);
+}
+
+.player-label .role {
+    font-size: 12px;
+    color: #ffd700;
+}
+
+.player-label .card-count {
+    font-size: 11px;
+    color: #aaa;
+}
+
+/* 游戏消息 */
+#game-message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.85);
+    color: #fff;
+    padding: 20px 40px;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    z-index: 20;
+    text-align: center;
+    white-space: pre-line;
+    border: 3px solid #ffd700;
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.3);
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+/* 底牌区域提示 */
+#landlord-cards-label {
+    position: absolute;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #ffd700;
+    font-size: 16px;
+    z-index: 5;
+}

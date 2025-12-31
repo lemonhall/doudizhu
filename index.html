@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D 斗地主</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container"></div>
+    
+    <!-- 玩家标签 -->
+    <div class="player-label" id="player-0" style="bottom: 20px; left: 50%; transform: translateX(-50%);">
+        你<br><span class="role"></span><br><span class="card-count"></span>
+    </div>
+    <div class="player-label" id="player-1" style="right: 20px; top: 50%; transform: translateY(-50%);">
+        电脑1<br><span class="role"></span><br><span class="card-count"></span>
+    </div>
+    <div class="player-label" id="player-2" style="left: 20px; top: 50%; transform: translateY(-50%);">
+        电脑2<br><span class="role"></span><br><span class="card-count"></span>
+    </div>
+
+    <!-- 游戏消息 -->
+    <div id="game-message"></div>
+
+    <!-- UI层 -->
+    <div id="ui-layer">
+        <button id="deal-btn">开始游戏</button>
+        
+        <!-- 叫地主按钮组 -->
+        <div id="call-btns" style="display: none;">
+            <button id="call-1">1分</button>
+            <button id="call-2">2分</button>
+            <button id="call-3">3分</button>
+            <button id="no-call">不叫</button>
+        </div>
+        
+        <!-- 出牌按钮组 -->
+        <div id="play-btns" style="display: none;">
+            <button id="play-btn">出牌</button>
+            <button id="pass-btn">不出</button>
+            <button id="hint-btn">提示</button>
+        </div>
+        
+        <!-- 重新开始 -->
+        <button id="restart-btn" style="display: none;">再来一局</button>
+    </div>
+    
+    <!-- 引入 Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- 引入游戏逻辑 -->
+    <script src="js/game.js"></script>
+</body>
+</html>
