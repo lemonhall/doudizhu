@@ -29,3 +29,7 @@
 - `index.html`: 游戏入口文件。
 - `css/style.css`: 样式文件。
 - `js/game.js`: 游戏核心逻辑（Three.js 场景、交互等）。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
